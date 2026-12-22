@@ -4,6 +4,12 @@ All notable changes to Stux.Dev's `.github` organization repository are document
 
 Each release's sections come in this order: Added, Changed, Fixed, Removed, Security, Deprecated. This project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.22-1
+
+### Changed
+
+- The README's footer and the organisation profile's is the standard Stux.Dev one, the same in every Stux.Dev repository: built and maintained by Stux.Dev, hosted by Stuxedo, part of the Stux.Group brand of businesses.
+
 ## v26.12.22
 
 ### Fixed
